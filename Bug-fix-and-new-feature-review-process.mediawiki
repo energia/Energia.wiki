@@ -1,9 +1,9 @@
 ==WORK IN PROGRESS==
 __TOC__
 ==Introduction==
-Purpose of this procedure is to allow for authors to easily share / review / discuss newly implemented features and bug fixes before pushing them into master. The review process will have an author (thats you), the reviewers and the moderator who will give it a final blessing.
+The goal of this process is to allow for authors to easily share / review / discuss newly implemented features and bug fixes before pushing them into master. The review process will have an author (thats you), the reviewers and the moderator who will give it a final blessing.
 ==Topic branches==
-This procedure evolves around topic branches. A “topic” branch is a separate branch that you use when working on a single “topic” (a bug fix, a new feature, or an experimental idea). Working on a topic branch instead of directly on top of “master” is recommended because:
+This process evolves around topic branches. A “topic” branch is a separate branch that you use when working on a single “topic” (a bug fix, a new feature, or an experimental idea). Working on a topic branch instead of directly on top of “master” is recommended because:
 
 * It allows you to work on multiple, separate topics simultaneously without having them all jumbled together in a single branch.
 * Topic branches are easily updated, which means that if the remote “master” evolves while you are working on your topic it is easy to incorporate those changes into your local topic branch before submitting (which in turn will make your topic apply cleanly on top of the current “master”).
