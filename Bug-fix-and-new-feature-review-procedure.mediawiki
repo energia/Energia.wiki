@@ -1,0 +1,36 @@
+==WORK IN PROGRESS==
+__TOC__
+==Introduction==
+Purpose of this procedure is to allow for authors to easily share / review / discuss newly implemented features and bug fixes before pushing them into master. The review process will have an author (thats you), the reviewers and the moderator who will give it a final blessing.
+==Topic branches==
+This procedure evolves around topic branches. A “topic” branch is a separate branch that you use when working on a single “topic” (a bug fix, a new feature, or an experimental idea). Working on a topic branch instead of directly on top of “master” is recommended because:
+
+* It allows you to work on multiple, separate topics simultaneously without having them all jumbled together in a single branch.
+* Topic branches are easily updated, which means that if the remote “master” evolves while you are working on your topic it is easy to incorporate those changes into your local topic branch before submitting (which in turn will make your topic apply cleanly on top of the current “master”).
+* If you receive feedback on your patches, having all the related changes grouped together in a topic makes it easy to tweak them and resubmit.
+*Working on a topic branch makes it easy to refactor a patch series into a logical, clear, clean sequence, which in turn makes your contribution easier to review and more likely to be included using the git rebase command.
+So, for all of these reasons a topic branch is ideal for preparing submissions even for simple contributions like single-commit bugfixes and the like.
+==The procedure===
+===1. Creating a topic branch===
+You are finally ready to address that bug or add that new feature that you have been thinking about. First think you need to do is to create a topic branch.
+<br/><br/>
+====1.1 Make sure that you're on your local "master" branch====
+ git checkout master
+''example:''
+ git checkout master
+ Already on 'master'
+====1.2 Create and switch to the new topic branch====
+Rules for naming your branch:
+# If you are adding a new feature, give the branch a name that in short '''describes''' the new feature and post fix it with '''_feat'''. e.g. when adding a Capacitive Touch library call it cap_touch_feat
+# When addressing a bug, you '''''must use the format issue_<nowiki><issue number></nowiki>'''''. e.g. issue_31.
+  git checkout -b issue_23
+''example:''
+ git checkout -b issue_23
+ Switched to a new branch 'issue_23'
+It is good practice to make sure you are on the right branch before you begin or continue your work using '''git branch'''.
+<br/>
+''example:''
+ git branch
+ * issue_23
+   master
+====1.3 Work you magic committing along the way but not push====
