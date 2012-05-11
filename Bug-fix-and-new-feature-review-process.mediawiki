@@ -44,9 +44,9 @@ Now that you have your topic branch setup, it is time to work your magic. You ar
 Once you are happy with your work, were it a bug fix or a new feature, it is time to prep your branch for a push up stream. If you have done a log of committing along the way then consider using git rebase to compound commits into one commit, re-order commits or amend your commit comments. Github provides an excellent [http://help.github.com/rebase/ rebase how to]. For the purpose of rebasing our topic branch issue_23 we can run:
  git rebase -i
 Now that your patches look clean and you are happy with the results, it is time to push the branch up. To push our issue_23 branch up we can run:
- git push origin issue_1
+ git push origin issue_23
 ''example:''
- git push origin issue_1
+ git push origin issue_23
  Counting objects: 5, done.
  Delta compression using up to 2 threads.
  Compressing objects: 100% (3/3), done.
