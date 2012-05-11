@@ -33,7 +33,7 @@ It is good practice to make sure you are on the right branch before you begin or
  git branch
  * issue_23
    master
-===2. Work you magic committing along the way===
+===2. Work your magic committing along the way===
 Now that you have your topic branch setup, it is time to work your magic. You are free to use whatever method you are used to to implement the feature or fix that bug. Try to limit the number of commits you do along the way. This will make it easier later on when we prep the branch for push. If you are working on something for which an github issue exists then do reference that issue in your commits. The format is: Issue #<issue number> e.g. Issue #23. The beauty of this is that once you push your branch all your commits that reference the issue will show up in the issue.
 
 [[images/IssueReference.jpg]]
