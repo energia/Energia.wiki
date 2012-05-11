@@ -53,4 +53,4 @@ Now that your patches look clean and you are happy with the results, it is time 
  Writing objects: 100% (3/3), 329 bytes, done.
  Total 3 (delta 0), reused 0 (delta 0)
  To git@github.com:robertinant/topics.git
-  * [new branch]      issue_1 -> issue_1
+  * [new branch]      issue_23 -> issue_23
