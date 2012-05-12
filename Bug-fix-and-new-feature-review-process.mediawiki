@@ -33,9 +33,10 @@ It is good practice to make sure you are on the right branch before you begin or
  git branch
  * issue_23
    master
-===2. Work you magic committing along the way===
+===2. Work your magic committing along the way===
 Now that you have your topic branch setup, it is time to work your magic. You are free to use whatever method you are used to to implement the feature or fix that bug. Try to limit the number of commits you do along the way. This will make it easier later on when we prep the branch for push. If you are working on something for which an github issue exists then do reference that issue in your commits. The format is: Issue #<issue number> e.g. Issue #23. The beauty of this is that once you push your branch all your commits that reference the issue will show up in the issue.
-[[File:IssueReference.jpg|Issue Reference]]
+
+[[images/IssueReference.jpg]]
 
 '''Please do consider following the guidelines set out in [[Coding Style]]'''.
 
@@ -43,6 +44,13 @@ Now that you have your topic branch setup, it is time to work your magic. You ar
 Once you are happy with your work, were it a bug fix or a new feature, it is time to prep your branch for a push up stream. If you have done a log of committing along the way then consider using git rebase to compound commits into one commit, re-order commits or amend your commit comments. Github provides an excellent [http://help.github.com/rebase/ rebase how to]. For the purpose of rebasing our topic branch issue_23 we can run:
  git rebase -i
 Now that your patches look clean and you are happy with the results, it is time to push the branch up. To push our issue_23 branch up we can run:
- git push origin issue_1
+ git push origin issue_23
 ''example:''
- 
+ git push origin issue_23
+ Counting objects: 5, done.
+ Delta compression using up to 2 threads.
+ Compressing objects: 100% (3/3), done.
+ Writing objects: 100% (3/3), 329 bytes, done.
+ Total 3 (delta 0), reused 0 (delta 0)
+ To git@github.com:robertinant/topics.git
+  * [new branch]      issue_23 -> issue_23
