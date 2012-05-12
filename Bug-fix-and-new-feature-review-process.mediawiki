@@ -1,3 +1,4 @@
+__NOTOC__
 ==WORK IN PROGRESS==
 ==Introduction==
 The goal of this process is to allow for authors to easily share / review / discuss newly implemented features and bug fixes before pushing them into master. The review process will have an author (thats you), the reviewers and the moderator who will give it a final blessing.
