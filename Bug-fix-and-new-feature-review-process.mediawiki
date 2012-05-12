@@ -34,12 +34,10 @@ It is good practice to make sure you are on the right branch before you begin or
  * issue_23
    master
 ===2. Work your magic committing along the way===
-Now that you have your topic branch setup, it is time to work your magic. You are free to use whatever method you are used to to implement the feature or fix that bug. Try to limit the number of commits you do along the way. This will make it easier later on when we prep the branch for push. If you are working on something for which an github issue exists then do reference that issue in your commits. The format is: Issue #<issue number> e.g. Issue #23. The beauty of this is that once you push your branch all your commits that reference the issue will show up in the issue.
-
+Now that you have your topic branch setup, it is time to work your magic. You are free to use whatever method you are used to to implement the feature or fix that bug. Try to limit the number of commits you do along the way. This will make it easier later on when we prep the branch for push. If you are working on something for which an github issue exists then do reference that issue in your commits. The format is: Issue #<nowiki><</nowiki>issue number<nowiki>></nowiki> e.g. Issue #23. The beauty of this is that once you push your branch all your commits that reference the issue will show up in the issue.
 [[images/IssueReference.jpg]]
-
+<br/>
 '''Please do consider following the guidelines set out in [[Coding Style]]'''.
-
 ===3. All done and ready to push===
 Once you are happy with your work, were it a bug fix or a new feature, it is time to prep your branch for a push up stream. If you have done a log of committing along the way then consider using git rebase to compound commits into one commit, re-order commits or amend your commit comments. Github provides an excellent [http://help.github.com/rebase/ rebase how to]. For the purpose of rebasing our topic branch issue_23 we can run:
  git rebase -i
@@ -54,3 +52,22 @@ Now that your patches look clean and you are happy with the results, it is time 
  Total 3 (delta 0), reused 0 (delta 0)
  To git@github.com:robertinant/topics.git
   * [new branch]      issue_23 -> issue_23
+===4. Review the request===
+Not that you have pushed everything up, you can start the review process by issuing a pull request. On github, navigate to the code page, select the branch you just committed and press the Pull Request button.
+<br/><br/>
+[[images/PullRequest.jpg]]
+===5. Previewing The Pull Request===
+After pressing the Pull Request button, you are presented with a preview page where you can enter a title and optional description, see exactly what commits will be included when the pull request is sent, and also see who the pull request will be sent to:
+<br/><br/>
+[[images/PullRequestPreview.jpg]]
+<br/></br>
+Switch to the Commits tabs to make sure you are sending the right commits.
+<br/><br/>
+[[images/CommitsTab.jpg]]
+Switch to the Files Changed tab to review the diff of changes.
+===5. Sending the pull request===
+Once you’ve entered the title and description, made any necessary customizations to the commit range, and reviewed the commits and file changes to be sent, press the Send Pull Request button.
+<br/><br/>
+[[images/PullRequestButton.jpg]]
+<br/><br/>
+After pressing the Send Pull Request button you will be taken to the Pull Request discussion and review page.
