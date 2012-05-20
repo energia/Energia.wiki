@@ -25,7 +25,8 @@ Double click the energia-0101EXXXX-macosx.dmg file and drag the Energia applicat
 Double click Energia.exe (Windows users) / Energia.app (Mac OS X users). Energia will start and an empty Sketch window will appear.
 [[images/EnergiaMainWindow.png]]
 ==Selecting the Serial Port==
-Select ''Serial Port'' from the ''Tools'' menu to view the available serial ports. On windows, they will be listed as COMXXX port and usually a higher number is the LaunchPad com port. On Mac OS X they will be listed as /dev/cu.uart-XXXX. '''''On Mac OS X make sure to select the /dev/cu.uart-XXXX and NOT the /dev/tty.uart-XXX'''''
+Select '''''Serial Port''''' from the '''''Tools''''' menu to view the available serial ports. On windows, they will be listed as COMXXX port and usually a higher number is the LaunchPad com port. On Mac OS X they will be listed as /dev/cu.uart-XXXX. '''''On Mac OS X make sure to select the /dev/cu.uart-XXXX and NOT the /dev/tty.uart-XXX'''''
 <br/>
 <br/>
 [[images/EnergiaSerialPort.png]]
+==Selecting the Board==
