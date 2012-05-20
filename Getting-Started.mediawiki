@@ -1,5 +1,5 @@
 Need help? The Energia [http://www.43oh.com/forum/viewforum.php?f=38 discussion forum] is hosted on 43oh.com.
-==1. Installing the LaunchPad drivers==
+==Installing the LaunchPad drivers==
 To use Energia you will need to have the LaunchPad drivers installed.
 ===For Windows Users:===
 If TI's Code Composer Studio 5.x with MSP430 suport is already installed on your computer then the drivers are already installed. Skip to the next step.
@@ -12,7 +12,7 @@ If TI's Code Composer Studio 5.x with MSP430 suport is already installed on your
 # Follow the instructions.
 ===For Linux Users===
 The LaunchPad drivers are already installed on most Linux distribution and no further steps are required. If the LaunchPad is not recognized then libusb might not be installed on your system.
-==2. Download Energia==
+==Download Energia==
 The most recent release of Energia can be downloaded from the [http://energia.github.com/Energia/download download] page.
 
 ===Windows users=== 
