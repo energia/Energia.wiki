@@ -19,7 +19,7 @@ The most recent release of Energia can be downloaded from the [http://energia.gi
 Double click and extract the energia-0101EXXXX-windows.zip file to a desired location.
 
 ===Mac OS X users===
-Double click the energia-0101EXXXX-windows.dmg file and drag the Energia application onto the Desktop.
+Double click the energia-0101EXXXX-macosx.dmg file and drag the Energia application onto the Desktop.
 
 ==Starting Energia==
 Double click Energia.exe (Windows users) / Energia.app (Mac OS X users). Energia will start and an empty Sketch window will appear.
