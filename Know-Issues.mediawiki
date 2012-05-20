@@ -7,7 +7,7 @@ The following functions are not implemented.
    - randomSeed()
    - random()
 
-=====Max OS X LaunchPad driver=====
+=====Mac OS X LaunchPad driver=====
 # OSX will abandon the device if the USB bus is constantly flooded with data by your device while the KEXT is loading. You will need to unplug and plug the device back in.
 # Communication starts only when OSX sets the Baud-rate (control line normal for all system)
 # OSX will create Network ports in your Network preference, this is normal.
