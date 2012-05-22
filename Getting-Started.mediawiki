@@ -31,7 +31,7 @@ Select '''''Serial Port''''' from the '''''Tools''''' menu to view the available
 <br/>
 [[images/EnergiaSerialPort.png]]
 ==Selecting the Board==
-To select the board or rather the msp430 in your LaunchPad, select '''''Boards''''' from the '''''Tools''''' menu and choose the board that matched the msp430 in the LaunchPad.
+To select the board or rather the msp430 in your LaunchPad, select '''''Board''''' from the '''''Tools''''' menu and choose the board that matched the msp430 in the LaunchPad.
 <br/>
 <br/>
 [[images/EnergiaBoardSelect.png]]
