@@ -2,6 +2,8 @@
 <br/>
 [[Help|Getting Help]]
 <br/>
+[[Hardware|Hardware pin mapping]]
+<br/>
 [[Coding Style]]
 <br/>
 [[Bug fix and new feature review process]]
