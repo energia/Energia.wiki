@@ -35,3 +35,5 @@ To select the board or rather the msp430 in your LaunchPad, select '''''Board'''
 <br/>
 <br/>
 [[images/EnergiaBoardSelect.png]]
+
+[[CommonErrorMessages]] : List of common errors after install and first use. What they might mean for newbies
