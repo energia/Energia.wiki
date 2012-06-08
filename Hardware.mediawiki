@@ -19,8 +19,8 @@ LED1, LED2, S2 and internal temp sensor can also be addressed by the alternative
 
 To turn on the red LED.
 
- pinMode(P1_0, OUTPUT);
- digitalWrite(P1_0, HIGH);
+ pinMode(RED_LED, OUTPUT);
+ digitalWrite(RED_LED, HIGH);
 
 This diagram shows the complete pin map for the LaunchPad in Energia. Also see the examples in Energia.
 
