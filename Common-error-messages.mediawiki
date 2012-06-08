@@ -30,6 +30,21 @@ collect2: ld returned 1 exit status
 ```
 rf2500: can't claim interface: Permission denied
 rf2500: failed to open RF2500 device
+rf2500: can't receive data: Result too large
+fet: open failed
+Trying again...
+rf2500: can't send data: Device not configured
+fet: open failed
 ```
 
-*not sure about this one yet..
+* This is a mac specific solution
+""..."" The msp CDC/ACM driver install tells us the following...
+Please Remove any Code-less Kext that Blocks the Ports. 
+E.g. ez430rf2500.kext. it will block any Kext from attaching to the Device. ""...""
+
+You get this error message is if you forget to do this... 
+In my case I had to go into /System/Library/Extensions/
+and remove MSP430LPCDC.kext
+```
+rm /System/Library/Extensions/MSP430LPCDC.kext
+```
