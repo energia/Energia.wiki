@@ -5,52 +5,48 @@ Need help? The Energia [http://www.43oh.com/forum/viewforum.php?f=38 discussion 
 There are some error messages that are not so obvious what they mean. This is a living collection of messages and some possible meanings.
 
 ====1) Unable to find device==== 
-```
-"usbutil: unable to find a device matching 0451:f432"
-```
+ "usbutil: unable to find a device matching 0451:f432"
 *You have selected the wrong serial port.
 *Your launchpad is not connected to the USB.
 *There is bug Mac OS X in the driver that caused the Launchpad to be disconnected. Unplug/plug the LaunchPad to make Mac OS X recognize it again.
 *Note Energia will recognize your launchpad once it is connected to the usb. 2 extra lines will appear in the tools->Serial Port menu 
 
 ====2) Undefined reference to <code>setup()</code>====
-```
-core.a(main.cpp.o): In function `main':**
-/Applications/Energia.app/Contents/Resources/Java/hardware/msp430/cores/msp430/main.cpp:7: undefined reference to `setup'**
-collect2: ld returned 1 exit status**
-```
+
+ core.a(main.cpp.o): In function `main':**
+ /Applications/Energia.app/Contents/Resources/Java/hardware/msp430/cores/msp430/main.cpp:7: 
+ undefined reference to `setup'**
+ collect2: ld returned 1 exit status**
+
 *You don't have a setup function defined, or have a typo in the name. See [http://arduino.cc/en/Tutorial/BareMinimum BareMinimum] example for more information.
 
 ====3) Undefined reference to <code>loop()</code>====
-```
-core.a(main.cpp.o): In function `main':
-/Applications/Energia.app/Contents/Resources/Java/hardware/msp430/cores/msp430/main.cpp:10: undefined reference to `loop'
-collect2: ld returned 1 exit status
-```
+
+ core.a(main.cpp.o): In function `main':
+ /Applications/Energia.app/Contents/Resources/Java/hardware/msp430/cores/msp430/main.cpp:10: 
+ undefined reference to `loop'
+ collect2: ld returned 1 exit status
 
 *You don't have a loop function defined, or have a typo in the name. See [http://arduino.cc/en/Tutorial/BareMinimum BareMinimum] example for more information.
 
 ====4) Can't claim interface====
-```
-rf2500: can't claim interface: Permission denied
-rf2500: failed to open RF2500 device
-rf2500: can't receive data: Result too large
-fet: open failed
-Trying again...
-rf2500: can't send data: Device not configured
-fet: open failed
-```
+
+ rf2500: can't claim interface: Permission denied
+ rf2500: failed to open RF2500 device
+ rf2500: can't receive data: Result too large
+ fet: open failed
+ Trying again...
+ rf2500: can't send data: Device not configured
+ fet: open failed
 
 * This is a mac specific solution
- The msp CDC/ACM driver install tells us the following...
-Please Remove any Code-less Kext that Blocks the Ports. 
-E.g. ez430rf2500.kext. it will block any Kext from attaching to the Device. 
+The msp CDC/ACM driver install tells us the following...
+''"Please Remove any Code-less Kext that Blocks the Ports. E.g. ez430rf2500.kext. it will block any Kext from attaching to the Device."''
 
 You get this error message is if you did not remove the ez430rf2500.kext driver or did not read it during the install.
 
 To fix is simple: Unplug your LaunchPad, Open a terminal and type the following command:
-```
-sudo rm /System/Library/Extensions/ez430rf2500.kext
-```
-If you do not yet have the driver installed then get it from the link in the [[Getting Started]] guide.
-Plug in your LaunchPad and all should be OK.
+
+ sudo rm /System/Library/Extensions/ez430rf2500.kext
+
+If you do not yet have the driver installed then get it from the link in the [[Getting Started]] guide. Plug in your LaunchPad and all should be OK.
