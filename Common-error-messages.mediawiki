@@ -1,3 +1,4 @@
+__NOTOC__
 There are some error messages that are not so obvious what they mean. This is a living collection of messages and some possible meanings.
 
 ====1)====
