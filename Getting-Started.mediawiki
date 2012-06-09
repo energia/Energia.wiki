@@ -35,3 +35,17 @@ To select the board or rather the msp430 in your LaunchPad, select '''''Board'''
 <br/>
 <br/>
 [[images/EnergiaBoardSelect.png]]
+==Uploading Your First Blinky Sketch==
+To load the Blinky example into the editor, select Blink from the '''''Blink''''' from the '''''File->Examples->1.Basics''''' menu.
+<br/>
+<br/>
+[[images/Blink.jpg]]
+<br/>
+<br/>
+To compile and upload the Sketch to the LaunchPad click the [[images/UploadButton.png]] button.
+<br/>
+<br/>
+[[images/Upload.jpg]]
+<br/>
+<br/>
+If all is well then the green LED on your LaunchPad is happily blinking. Congratulations, you have uploaded your first Sketch. Energia includes many more examples to get you started with your electronic project. Need help? The Energia [http://www.43oh.com/forum/viewforum.php?f=38 discussion forum] is hosted on 43oh.com.
