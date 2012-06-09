@@ -7,7 +7,7 @@
    - randomSeed()
    - random()
 
-*The function `analogWrite(...)` outputs a PWM signal with half the expected frequency and the duty cycle is only adjustable form 0 to 50%.
+*The function <code>analogWrite(...)</code> outputs a PWM signal with half the expected frequency and the duty cycle is only adjustable form 0 to 50%.
 
 =====Mac OS X LaunchPad driver=====
 # OSX will abandon the device if the USB bus is constantly flooded with data by your device while the KEXT is loading. You will need to unplug and plug the device back in.
