@@ -43,9 +43,8 @@ This diagram shows the complete pin map for the LaunchPad in Energia. Also see t
  * GREEN_LED = LED2 = P1_6 = pin 14
  * PUSH2 = S2 = P1_3 = pin 5
 
-V1.5 and later of the launchpad shipped without pullup resistors (C24 R34 47Kohm) on PUSH2 (S2 or P1_3 or pin 5). This is to save power (77uA) if port P1_3 is driven LOW to reduce power consumption.
-Look at your launchpad, just below the "M" in the text "MSP-EXP430G2" see if R34 is missing". To make sketches that are using PUSH2 on newer launchpads work, the pinMode has to be changed to enable the internal pullup resistor in the MSP430. This is a simple change
-```
-e.g. pinMode(PUSH2, INPUT); becomes  pinMode(PUSH2, INPUT_PULLUP);
-or pinMode (P1_3, INPUT) ; becomes pinMode(P1_3, INPUT_PULLUP);
-```
+V1.5 and later of the launchpad shipped without pullup resistors (C24 R34 47Kohm) on PUSH2 (S2 or P1_3 or pin 5). This is to reduce power consumption (77uA) if port P1_3 is driven LOW.
+On your LaunchPad just below the "M" in the text "MSP-EXP430G2" see if R34 is missing. To make sketches that are using PUSH2 on newer launchpads work, the pinMode has to be changed to enable the internal pullup resistor in the MSP430. This is a simple change
+
+e.g. <code>pinMode(PUSH2, INPUT);</code> becomes <code>pinMode(PUSH2, INPUT_PULLUP);</code>
+or <code>pinMode(P1_3, INPUT);</code> becomes <code>pinMode(P1_3, INPUT_PULLUP);</code>
