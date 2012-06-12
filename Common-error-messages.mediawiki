@@ -50,3 +50,11 @@ To fix is simple: Unplug your LaunchPad, Open a terminal and type the following 
  sudo rm /System/Library/Extensions/ez430rf2500.kext
 
 If you do not yet have the driver installed then get it from the link in the [[Getting Started]] guide. Plug in your LaunchPad and all should be OK.
+
+====5) Could not write device memory====
+```
+fet: FET returned error code 7 (Could not write device memory)
+fet: failed to write to 0xc000
+ihex: error on line 44
+```
+You get this error message on the mac if you attempt to download to the wrong device. In this case the board selected was MSP430G2553 and the device on the board was an MSP430G2231. You need to select the correct board in the Tools->Board menu in Energia or insert the device on the LaunchPad that matches your selection.
