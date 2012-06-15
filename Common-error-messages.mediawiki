@@ -8,7 +8,8 @@ There are some error messages that are not so obvious what they mean. This is a 
  "usbutil: unable to find a device matching 0451:f432"
 *You have selected the wrong serial port.
 *Your launchpad is not connected to the USB.
-*There is bug Mac OS X in the driver that caused the Launchpad to be disconnected. Unplug/plug the LaunchPad to make Mac OS X recognize it again.
+*You are using a usb power cord, not a data cord.
+*There is bug Mac OS X in the driver that caused the Launchpad to be disconnected. Unplug/plug the LaunchPad to make Mac OS X recognize it again. (if you have programmed the Launchpad with code that is writing out serial data, hold the reset button on the launchpad for a few seconds when you connect the usb...then your mac should be able to upload again)
 *Note Energia will recognize your launchpad once it is connected to the usb. 2 extra lines will appear in the tools->Serial Port menu 
 
 ====2) Undefined reference to <code>setup()</code>====
