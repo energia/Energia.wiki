@@ -72,6 +72,10 @@ Once you’ve entered the title and description, made any necessary customizatio
 [[images/PullRequestButton.jpg]]
 <br/><br/>
 After pressing the Send Pull Request button you will be taken to the Pull Request discussion and review page. This is where you 
+
+
+'''note: ''' There is another way to make pull requests, attached to a GitHub issue, using the '''hub'' script. See [[using hub]] for more information.
+
 ===6. Reviewing a pull request===
 When you receive a pull request, the first thing to do is review the set of proposed changes. Pull requests are tightly integrated with the underlying git repository, so you can see exactly what commits would be merged should the request be accepted:
 
