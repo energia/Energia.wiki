@@ -1,4 +1,4 @@
-===The hub command line tool===
+# The hub command line tool
 
 Github has a feature to attach a pull request to an existing issue using the `hub` command line tool. You can get hub here: [[https://github.com/defunkt/hub]]. Search for '''standalone''' on that page.
 
