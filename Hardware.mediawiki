@@ -48,3 +48,8 @@ On your LaunchPad just below the "M" in the text "MSP-EXP430G2" see if R34 is mi
 
 e.g. <code>pinMode(PUSH2, INPUT);</code> becomes <code>pinMode(PUSH2, INPUT_PULLUP);</code>
 or <code>pinMode(P1_3, INPUT);</code> becomes <code>pinMode(P1_3, INPUT_PULLUP);</code>
+
+
+=====Serial port communication, Hardware UART =====
+* (Launchpad board v1.5) If you need to use the hardware UART on say an MSP430G2553, you need to rotate the RX/TX jumpers (Rickta59 on IRC)
+
