@@ -9,12 +9,7 @@
 
 *The function <code>analogWrite(...)</code> outputs a PWM signal with half the expected frequency and the duty cycle is only adjustable form 0 to 50%.
 
-*delay() on devices that run at 1 MHz is half of what it needs to be due to a rounding error in the calculation of the watchdog timer ticks per milliseconds. This issue is fixed in master and will be included in the next release.
-For details see: 
-<br/>
-https://github.com/energia/Energia/pull/72
-<br/>
-https://github.com/energia/Energia/pull/78
+*delay() on devices that run at 1 MHz is half of what it needs to be due to a rounding error in the calculation of the watchdog timer ticks per milliseconds. This issue is fixed in master and will be included in the next release. For details see: [https://github.com/energia/Energia/pull/72 Issue 72] and [https://github.com/energia/Energia/pull/78 Issue 78]
 
 =====Mac OS X LaunchPad driver=====
 # OSX will abandon the device if the USB bus is constantly flooded with data by your device while the KEXT is loading. You will need to unplug and plug the device back in.
