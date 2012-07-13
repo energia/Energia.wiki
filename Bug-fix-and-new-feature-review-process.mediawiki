@@ -1,6 +1,5 @@
 __NOTOC__
 Need help? The Energia [http://www.43oh.com/forum/viewforum.php?f=38 discussion forum] is hosted on 43oh.com.
-==WORK IN PROGRESS==
 ==Introduction==
 The goal of this process is to allow for authors to easily share / review / discuss newly implemented features and bug fixes before pushing them into master. The review process will have an author (thats you), the reviewers and the moderator who will give it a final blessing.
 ==Topic branches==
@@ -71,12 +70,10 @@ Once you’ve entered the title and description, made any necessary customizatio
 <br/><br/>
 [[images/PullRequestButton.jpg]]
 <br/><br/>
-After pressing the Send Pull Request button you will be taken to the Pull Request discussion and review page. This is where you 
+After pressing the Send Pull Request button you will be taken to the Pull Request discussion and review page. 
 
 
-'''note: ''' There is another way to make pull requests, attached to a GitHub issue, using the '''hub'' script. See [[using hub]] for more information.
+'''note: ''' There is another way to send a pull requests, attached to a GitHub issue, using the '''hub'' script. See [[using hub]] for more information.
 
 ===6. Reviewing a pull request===
-When you receive a pull request, the first thing to do is review the set of proposed changes. Pull requests are tightly integrated with the underlying git repository, so you can see exactly what commits would be merged should the request be accepted:
-
-If you are reviewing somebody else's Pull Request, 
+When you receive a pull request, the first thing to do is review the set of proposed changes. Pull requests are tightly integrated with the underlying git repository, so you can see exactly what commits would be merged should the request be accepted.
