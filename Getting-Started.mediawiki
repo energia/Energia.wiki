@@ -4,8 +4,8 @@ Need help? The Energia [http://www.43oh.com/forum/viewforum.php?f=38 discussion 
 To use Energia you will need to have the LaunchPad drivers installed.
 =====For Windows Users:=====
 If TI's Code Composer Studio 5.x with MSP430 suport is already installed on your computer then the drivers are already installed. Skip to the next step.
-# Download the LaunchPad drivers for Windows: [https://github.com/energia/Energia/raw/gh-pages/files/EZ430-UART.zip LaunchPad CDC drivers zip file for Windows]
-# Unzip and double click DPinst.exe.
+# Download the LaunchPad drivers for Windows: [https://github.com/energia/Energia/raw/gh-pages/files/EZ430-UART.zip LaunchPad CDC drivers zip file for Windows 32 and 64 bit]
+# Unzip and double click DPinst.exe for Windows 32bit or DPinst64.exe for Windows 64 bit.
 # Follow the instructions.
 =====For Mac OS X Users=====
 # Download the LaunchPad drivers for Mac OS X: [https://github.com/energia/Energia/raw/gh-pages/files/MSP430LPCDC-1.0.3b.zip LaunchPad CDC drivers zip file for Max OS X]
