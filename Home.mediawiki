@@ -1,6 +1,8 @@
 [[Getting Started]]
 <br/>
 [[Help|Getting Help]]
+</br>
+[[Know Issues]]
 <br/>
 [[Hardware|Hardware pin mapping]]
 <br/>
@@ -12,4 +14,3 @@
 <br/>
 [[Common error messages]]
 <br/>
-[[Know Issues]]
