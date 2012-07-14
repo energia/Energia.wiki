@@ -11,6 +11,28 @@
 
 *delay() on devices that run at 1 MHz is half of what it needs to be due to a rounding error in the calculation of the watchdog timer ticks per milliseconds. This issue is fixed in master and will be included in the next release. For details see: [https://github.com/energia/Energia/pull/72 Issue 72] and [https://github.com/energia/Energia/pull/78 Issue 78]
 
+*TimerSerial is broken for msp430g2231. When compiling the TimerSerial example the following error will occur.
+
+ TimerSerial.cpp: In static member function 'static void TimerSerial::RxIsr()':
+ TimerSerial.cpp:205:16: error: 'TA0IV_TACCR1' was not declared in this scope
+
+Apply the following patch to the file <code>hardware/msp430/libraries/TimerSerial/TimerSerial.cpp</code>
+
+ --- TimerSerial.cpp.org	2012-07-14 08:28:59.000000000 -0700
+ +++ TimerSerial.cpp	2012-07-14 08:35:00.000000000 -0700
+ @@ -194,6 +194,10 @@
+  #define TIMERA1_VECTOR TIMER0_A1_VECTOR
+  #endif /* TIMER0_A0_VECTOR */
+  
+ +#ifndef TA0IV_TACCR1
+ +#define TA0IV_TACCR1 TAIV_TACCR1
+ +#endif /* TA0IV_TACCR1 */
+ +
+  //Timer A1 interrupt service routine
+  __attribute__((interrupt(TIMERA1_VECTOR)))
+  void TimerSerial::RxIsr(void)
+
+
 =====Mac OS X LaunchPad driver=====
 # OSX will abandon the device if the USB bus is constantly flooded with data by your device while the KEXT is loading. You will need to unplug and plug the device back in.
 # Communication starts only when OSX sets the Baud-rate (control line normal for all system)
