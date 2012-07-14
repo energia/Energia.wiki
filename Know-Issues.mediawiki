@@ -1,17 +1,22 @@
+__NOTOC__
 ==Know issues in 0101E0006==
 =====Core functionality=====
-*The following functions are not implemented.
+
+;The following functions are not implemented.
    - tone()
    - noTone()
    - micros()
    - randomSeed()
    - random()
 
-*The function <code>analogWrite(...)</code> outputs a PWM signal with half the expected frequency and the duty cycle is only adjustable form 0 to 50%.
+;analogWrite(...)
+The function <code>analogWrite(...)</code> outputs a PWM signal with half the expected frequency and the duty cycle is only adjustable form 0 to 50%.
 
-*delay() on devices that run at 1 MHz is half of what it needs to be due to a rounding error in the calculation of the watchdog timer ticks per milliseconds. This issue is fixed in master and will be included in the next release. For details see: [https://github.com/energia/Energia/pull/72 Issue 72] and [https://github.com/energia/Energia/pull/78 Issue 78]
+;delay() 
+delay() on devices that run at 1 MHz (e.g. msp430g2231) is half of what it needs to be due to a rounding error in the calculation of the watchdog timer ticks per milliseconds. This issue is fixed in master and will be included in the next release. For details see: [https://github.com/energia/Energia/pull/72 Issue 72] and [https://github.com/energia/Energia/pull/78 Issue 78]
 
-*TimerSerial is broken for msp430g2231. When compiling the TimerSerial example the following error will occur.
+;TimerSerial
+TimerSerial is broken for msp430g2231. When compiling the TimerSerial example the following error will occur.
 
  TimerSerial.cpp: In static member function 'static void TimerSerial::RxIsr()':
  TimerSerial.cpp:205:16: error: 'TA0IV_TACCR1' was not declared in this scope
