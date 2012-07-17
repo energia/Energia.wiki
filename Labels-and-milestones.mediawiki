@@ -1,4 +1,3 @@
-
 __NOTOC__
 Labels and milestones are very helpful for sorting, grouping and managing the issues.
 
@@ -15,8 +14,10 @@ Labels allow to sort the issues and prioritise them:
 * '''Boards''': other boards as CC430, MSP-EXP430FR5739 and other MSP430G2xxx than 2331, 2452 and 2553
 * '''Booster Pack''': related to a Booster Pack, as TouchCap, CC110L Air Module, LCD, ...
 
-===OS-Specific issue===
+===OS-Specific===
 * '''Linux'''
+* '''Mac OS X'''
+* '''Windows'''
 
 ===Other classification===
 * '''Question''': open question
