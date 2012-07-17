@@ -10,7 +10,7 @@
 <br/>
 [[Bug fix and new feature review process]]
 <br/>
-[[Labels and Releases]]
+[[Labels and Milestones]]
 <br/>
 [[Using hub| Using hub to attach a pull request to an existing issue]]
 <br/>
