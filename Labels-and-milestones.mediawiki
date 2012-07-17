@@ -8,7 +8,7 @@ Labels allow to sort the issues and prioritise them:
 * '''Bug'''
 * '''Core''': core libraries at in the [https://github.com/energia/Energia/tree/master/hardware/msp430/cores/msp430 hardware/msp430/cores/msp430] folder
 * '''Non-core libraries''': additional libraries as in the [https://github.com/energia/Energia/tree/master/hardware/msp430/libraries hardware/msp430/libraries] folder
-* '''Enhancement''': other libraries neither core or non-core
+* '''Enhancement''': other libraries neither core or non-core, as examples or for Booster Packs  
 
 ===Perimeter===
 * '''Boards''': other boards as CC430, MSP-EXP430FR5739 and other MSP430G2xxx than 2331, 2452 and 2553
