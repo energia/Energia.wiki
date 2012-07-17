@@ -1,10 +1,9 @@
 
-
 __NOTOC__
 Labels and milestones are very helpful for sorting, grouping and managing the issues.
 
 ==Labels==
-Labels allow to sort the issue and prioritise them:
+Labels allow to sort the issues and prioritise them:
 
 ===Typology===
 * '''Bug'''
