@@ -1,0 +1,39 @@
+
+
+__NOTOC__
+Labels and milestones are very helpful for sorting, grouping and managing the issues.
+
+==Labels==
+Labels allow to sort the issue and prioritise them:
+
+===Typology===
+* '''Bug'''
+* '''Core''': core libraries at in the [https://github.com/energia/Energia/tree/master/hardware/msp430/cores/msp430 hardware/msp430/cores/msp430] folder
+* '''Non-core libraries''': additional libraries as in the [https://github.com/energia/Energia/tree/master/hardware/msp430/libraries hardware/msp430/libraries] folder
+
+===Perimeter===
+* '''Enhancement'''
+* '''Boards''': other boards as CC430, MSP-EXP430FR5739 and other MSP430G2xxx than 2331, 2452 and 2553
+* '''Booster Pack''': related to a Booster Pack, as TouchCap, CC110L Air Module, LCD, ...
+
+===OS-Specific issue===
+* '''Linux'''
+
+===Other classification===
+* '''Question''': open question
+* '''Duplicate''': duplicate issue, please merge
+* '''Invalid'''
+
+<i> More than one label can be used, eg. <code>Bug</code> <code>Core</code>. </i>
+
+==Milestones===
+A milestone groups issues to be fixed before releasing a deliverable, with a deadline.
+
+As at today, 
+* '''RC1''' released under `0101E0006` on April 19 ~ May 21, 2012
+* '''RC2''' planned for end of July, 2012 with fixes for the following core issues:
+: [https://github.com/energia/Energia/issues/74 #74] PxSEL
+: [https://github.com/energia/Energia/issues/65 #65] One-Wire
+: [https://github.com/energia/Energia/issues/60 #60] Serial Port
+: [https://github.com/energia/Energia/issues/31 #31] I2C Slave
+: [https://github.com/energia/Energia/issues/8 #8] I2C
