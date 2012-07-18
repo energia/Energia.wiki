@@ -2,7 +2,7 @@
 <br/>
 [[Help|Getting Help]]
 <br/>
-[[Know Issues]]
+[[Known Issues]]
 <br/>
 [[Hardware|Hardware pin mapping]]
 <br/>
