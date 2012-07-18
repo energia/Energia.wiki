@@ -34,7 +34,7 @@ Figure 3: Screenshot of Energia code using the hardware UART.
 <br/>
 ===Software UART===
 
-==Hardware UART on Launchpad 1.4 or earlier==
-<p>If you have a Launchpad of v1.4 or earlier (versions that have no 'Rev x.x' printed below the 'MSP-EXP430G2' label are pre 1.5) is is possible to use hardware UART by replacing the MSP430 with a newer model, such as the MSP430G2553 and then cross connecting the serial pins in header J3 as pictured in figure 4.</p>
+==Hardware UART on Launchpad 1.4==
+<p>If you have a Launchpad of v1.4 (versions that have no 'Rev x.x' printed below the 'MSP-EXP430G2' label are pre 1.5) is is possible to use hardware UART by replacing the MSP430 with a newer model, such as the MSP430G2553 and then cross connecting the serial pins in header J3 as pictured in figure 4.</p>
 [[images/Launchpad1_4HWSerial.jpg]]<br/>
 Figure 4: Cross Connection of J3 for hardware UART.
