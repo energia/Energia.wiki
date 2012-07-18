@@ -21,12 +21,12 @@ If your Launchpad is version 1.5 it will be labeled "MSP-EXP430G2" with the text
 Figure 2: Launchpad Revision 1.5
 <br/>
 <p>
-The Launchpad 1.5 ships with the jumpers in their default position (software UART only) to mimic the behavior of earlier revisions of the Launchpad. By rotating the jumpers, you can use the [http://arduino.cc/en/Reference/serial Arduino Serial Library] normally, although the on board Launchpad USB to serial bridge is limited to 9600 baud, as opposed to the higher baud rates available on recent Arduino boards like as the Uno.
+The Launchpad 1.5 ships with the jumpers in their default position (software UART only) to mimic the behavior of earlier revisions of the Launchpad. By rotating the jumpers, you can use the [http://arduino.cc/en/Reference/serial Arduino Serial Library] normally.
 </p>
 ==Software Configuration==
 ===Hardware UART===
 <p>
-For hardware UART users, the configuration is extremely simple -- it behaves exactly the same as on the Arduino platform.
+For hardware UART users, the configuration is extremely simple -- it behaves exactly the same as on the Arduino platform. It is noteworthy however, that the onboard Launchpad USB to serial bridge is limited to 9600 baud, as opposed to the higher baud rates available on recent Arduino boards like as the Uno
 </p>
 <br/>
 [[images/EnergiaHardwareSerial.png]]<br/>
