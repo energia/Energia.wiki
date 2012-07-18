@@ -1,5 +1,5 @@
 __NOTOC__
-==Know issues in 0101E0006==
+==Known issues in 0101E0006==
 =====Core functionality=====
 
 ;The following functions are not implemented.
