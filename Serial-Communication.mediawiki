@@ -8,17 +8,18 @@ It is important to note that there are several revisions of the Launchpad in the
 There are several versions of the Launchpad in the wild, and as each package ships with two different MSPs, the array of configurations can be bewildering to the user new to the Launchpad platform or new to microcontroller programming in general. The latest Launchpad, (v1.5) ships with a [http://www.ti.com/product/msp430g2553 MSP430G2553] seated in the DIP socket, as pictured in figure 1.
 </p>
 [[images/M430G2553.jpg]]<br/>
-Figure 1: MSP430 with hardware UART.
+Figure 1: MSP430 chip with hardware UART.
 <p>
 It is ultimately the chip in the socket that determines the availability of hardware Serial, as all versions of the launchpad board can be reconfigured to support MSP430 chips with a hardware UART if you have them on hand.
 '''The other chip that ships in the Launchpad v1.5 box is an [http://www.ti.com/product/msp430g2452 MSP430G2452], which does not have an onboard hardware UART. Therefore, even if you have Launchpad v1.5 it is advisable to check that you have the right chip inserted before proceeding'''</p>
 <p>
 If your Launchpad is version 1.4 or earlier, the chips that it shipped with have no hardware UART and thus, no hardware configuration is necessary, but you must use the SoftwareSerial library included in Energia to communicate over the serial port. Unfortunately, software serial communication will use more CPU cycles than the hardware option. With that in mind, if you are coming from the Arduino world, it might be worth the cost to obtain a 1.5 or later Launchpad or a replacement MSP430 such as the [http://www.ti.com/product/msp430g2553 MSP430G2553]. '''If you have a chip such as the MSP430G2553 with hardware UART and would like to use a revision 1.4 or earlier launchpad, see the guide below'''
 </p>
-If your Launchpad is version 1.5 it will be labeled "MSP-EXP430G2" with the text "Rev 1.5" in smaller type immediately below, as pictured. In order to enable the Hardware UART on the launchpad, you must manually change the jumper positions to match those pictured in figure 2.
-<br/>
+<p>
+If your Launchpad is version 1.5 it will be labeled "MSP-EXP430G2" with the text "Rev 1.5" in smaller type immediately below, as pictured. In order to enable the Hardware UART on the launchpad, you must manually change the jumper positions on header J3 to match those pictured in figure 2, by rotating them 90 degrees from the position the shipped in. A diagram is silkscreened on the board for clarity.
+</p>
 [[images/Launchpad.jpg]]<br/>
-Figure 2: Launchpad Revision 1.5
+Figure 2: Launchpad Revision 1.5 with jumpers set for hardware UART
 <br/>
 <p>
 The Launchpad 1.5 ships with the jumpers in their default position (software UART only) to mimic the behavior of earlier revisions of the Launchpad. By rotating the jumpers, you can use the [http://arduino.cc/en/Reference/serial Arduino Serial Library] normally.
