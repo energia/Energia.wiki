@@ -26,7 +26,7 @@ The Launchpad 1.5 ships with the jumpers in their default position (software UAR
 ==Software Configuration==
 ===Hardware UART===
 <p>
-For hardware UART users, the configuration is extremely simple -- it behaves exactly the same as on the Arduino platform. It is noteworthy however, that the onboard Launchpad USB to serial bridge is limited to 9600 baud, as opposed to the higher baud rates available on recent Arduino boards like as the Uno
+For hardware UART users, the configuration is extremely simple -- it behaves exactly the same as on the Arduino platform. It is noteworthy however, that '''the onboard Launchpad USB to serial bridge is limited to 9600 baud''', as opposed to the higher baud rates available on recent Arduino boards like as the Uno
 </p>
 <br/>
 [[images/EnergiaHardwareSerial.png]]<br/>
