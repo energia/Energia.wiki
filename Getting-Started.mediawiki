@@ -28,9 +28,9 @@ Double click Energia.exe (Windows users) / Energia.app (Mac OS X users). Energia
 ==Selecting the Serial Port==
 Select '''''Serial Port''''' from the '''''Tools''''' menu to view the available serial ports. On windows, they will be listed as COMXXX port and usually a higher number is the LaunchPad com port. On Mac OS X they will be listed as /dev/cu.uart-XXXX. '''''On Mac OS X make sure to select the /dev/cu.uart-XXXX and NOT the /dev/tty.uart-XXX'''''
 <br/>
-<p>For more on configuring your Launchpad for serial communication, see [[Serial-Communication]]</p>
 <br/>
 [[images/EnergiaSerialPort.png]]
+<p>For more on configuring your Launchpad for serial communication, see [[Serial-Communication]]</p>
 ==Selecting the Board==
 To select the board or rather the msp430 in your LaunchPad, select '''''Board''''' from the '''''Tools''''' menu and choose the board that matched the msp430 in the LaunchPad.
 <br/>
