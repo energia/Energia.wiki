@@ -6,6 +6,8 @@
 <br/>
 [[Hardware|Hardware pin mapping]]
 <br/>
+[[Serial-Communication]]
+<br/>
 [[Coding Style]]
 <br/>
 [[Bug fix and new feature review process]]
