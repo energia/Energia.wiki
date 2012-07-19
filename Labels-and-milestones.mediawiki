@@ -1,4 +1,3 @@
-
 Labels and milestones are very helpful for sorting, grouping and managing the issues.
 
 ==Labels==
@@ -6,7 +5,7 @@ Labels allow to sort the issues and prioritise them:
 
 ===Typology===
 * '''Bug'''
-* '''Energia''': Energia IDE-related feature
+* '''Energia IDE''': Energia IDE-related feature
 * '''Core''': core libraries at in the [https://github.com/energia/Energia/tree/master/hardware/msp430/cores/msp430 hardware/msp430/cores/msp430] folder
 * '''Non-core libraries''': additional libraries as in the [https://github.com/energia/Energia/tree/master/hardware/msp430/libraries hardware/msp430/libraries] folder
 * '''Enhancement''': other libraries neither core or non-core, as examples or for Booster Packs  
