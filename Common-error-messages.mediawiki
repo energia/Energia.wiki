@@ -1,6 +1,5 @@
 __NOTOC__
 Need help? The Energia [http://www.43oh.com/forum/viewforum.php?f=38 discussion forum] is hosted on 43oh.com.
-<br\>
 
 There are some error messages that are not so obvious what they mean. This is a living collection of messages and some possible meanings.
 
@@ -59,3 +58,11 @@ fet: failed to write to 0xc000
 ihex: error on line 44
 ```
 You get this error message on the mac if you attempt to download to the wrong device. In this case the board selected was MSP430G2553 and the device on the board was an MSP430G2231. You need to select the correct board in the Tools->Board menu in Energia or insert the device on the LaunchPad that matches your selection.
+
+====6) section `.bss' will not fit in region `ram'====
+if you see an error message similar to the one below then this means that the Sketch + Libraries is asking for more RAM than is available on the msp430 selected. Reduce the number of libraries used in your Sketch and/or limit the amount of variables in your Sketch. Or select a different msp430 with more RAM.
+```
+..../hardware/tools/msp430/bin/../lib/gcc/msp430/4.6.3/../../../../msp430/bin/ld: master_reader.cpp.elf section `.bss' will not fit in region `ram'
+..../hardware/tools/msp430/bin/../lib/gcc/msp430/4.6.3/../../../../msp430/bin/ld: region `ram' overflowed by 34 bytes
+collect2: ld returned 1 exit status
+```
