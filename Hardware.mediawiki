@@ -39,7 +39,7 @@ This diagram shows the complete pin map for the LaunchPad in Energia. Also see t
  
  *(TA0.2): Only flavors with a comparator have TA0.2 on PIN 6
  *(TXD/RXD): TimerSerial: P3 = TXD, P4 = RXD; Hardware Serial: P3 = RXD, P4 = TXD 
- * RED_LED = LED1 = P1_2 = pin 2 
+ * RED_LED = LED1 = P1_0 = pin 2 
  * GREEN_LED = LED2 = P1_6 = pin 14
  * PUSH2 = S2 = P1_3 = pin 5
 
