@@ -1,3 +1,5 @@
+[[Release Notes]]
+</br/>
 [[Getting Started]]
 <br/>
 [[Help|Getting Help]]
