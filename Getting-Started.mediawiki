@@ -11,6 +11,7 @@ If TI's Code Composer Studio 5.x with MSP430 suport is already installed on your
 # Download the LaunchPad drivers for Mac OS X: [https://github.com/energia/Energia/raw/gh-pages/files/MSP430LPCDC-1.0.3b.zip LaunchPad CDC drivers zip file for Max OS X]
 # Unzip and double click MSP430LPCDC 1.0.3b.pkg
 # Follow the instructions.
+# Download and install Java from [Apple](http://support.apple.com/kb/DL1515).
 =====For Linux Users=====
 The LaunchPad drivers are already installed on most Linux distribution and no further steps are required. If the LaunchPad is not recognized then libusb might not be installed on your system.
 ==Download Energia==
@@ -21,6 +22,11 @@ Double click and extract the energia-0101EXXXX-windows.zip file to a desired loc
 
 =====Mac OS X Users=====
 Double click the energia-0101EXXXX-macosx.dmg file and drag the Energia application onto the Desktop.
+
+On OS X 10.8, as Energia isn't signed, proceed as follow:
+* First time you use Energia, press ctrl and click on Energia, choose Open on the menu.
+* A window states Energia isn't signed and asks for confirmation to launch it: confirm and Energia starts.
+* This procedure isn't required after.
 
 ==Starting Energia==
 Double click Energia.exe (Windows users) / Energia.app (Mac OS X users). Energia will start and an empty Sketch window will appear.
