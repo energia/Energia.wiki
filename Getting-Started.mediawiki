@@ -23,7 +23,7 @@ Double click and extract the energia-0101EXXXX-windows.zip file to a desired loc
 Double click the energia-0101EXXXX-macosx.dmg file and drag the Energia application onto the Application folder.
 
 
-Download and install Java from [http://support.apple.com/kb/DL1515 Apple].
+Download and install [http://support.apple.com/kb/DL1515 Java for OS X] from Apple.
 
 On OS X 10.8, as Energia 0101E0008 isn't signed, proceed as follow:
 * First time you use Energia, press `ctrl` and click on Energia, choose `Open` on the menu.
