@@ -23,8 +23,8 @@ Double click and extract the energia-0101EXXXX-windows.zip file to a desired loc
 =====Mac OS X Users=====
 Double click the energia-0101EXXXX-macosx.dmg file and drag the Energia application onto the Desktop.
 
-On OS X 10.8, as Energia isn't signed, proceed as follow:
-* First time you use Energia, press ctrl and click on Energia, choose Open on the menu.
+On OS X 10.8, as Energia 0101E0008 isn't signed, proceed as follow:
+* First time you use Energia, press `ctrl` and click on Energia, choose `Open` on the menu.
 * A window states Energia isn't signed and asks for confirmation to launch it: confirm and Energia starts.
 * This procedure isn't required after.
 
