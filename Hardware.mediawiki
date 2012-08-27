@@ -22,8 +22,7 @@ To turn on the red LED.
  pinMode(RED_LED, OUTPUT);
  digitalWrite(RED_LED, HIGH);
 
-This diagram shows the complete pin map for the LaunchPad in Energia. Also see the examples in Energia.
-
+This diagram shows the complete pin map for the LaunchPad in Energia. Also see the examples in Energia.[[images/MSP430G2452.jpg]]<br/>
                                    +--\-/--+
                             VCC   1|       |20  GND 
                (LED1) (A0)  P1.0  2|       |19  XIN 
@@ -52,4 +51,3 @@ or <code>pinMode(P1_3, INPUT);</code> becomes <code>pinMode(P1_3, INPUT_PULLUP);
 
 =====Serial port communication, Hardware UART =====
 * (Launchpad board v1.5) If you need to use the hardware UART on say an MSP430G2553, you need to rotate the RX/TX jumpers (Rickta59 on IRC)
-
