@@ -22,25 +22,10 @@ To turn on the red LED.
  pinMode(RED_LED, OUTPUT);
  digitalWrite(RED_LED, HIGH);
 
-This diagram shows the complete pin map for the LaunchPad in Energia. Also see the examples in Energia.[[images/MSP430G2452.jpg]]<br/>
-                                   +--\-/--+
-                            VCC   1|       |20  GND 
-               (LED1) (A0)  P1.0  2|       |19  XIN 
-   *(TXD/RXD) (TA0.0) (A1)  P1.1  3|   M   |18  XOUT
-   *(TXD/RXD) (TA0.1) (A2)  P1.2  4|   S   |17  TEST
-                 (S2) (A3)  P1.3  5|   P   |16  RST#  (S1)
-                      (A4)  P1.4  6|   4   |15  P1.7  (A7)         (SDA) (MISO) depends on chip
-              (TA0.0) (A5)  P1.5  7|   3   |14  P1.6  (A6) (TA0.2) (SCL) (MOSI) (LED2)
-                            P2.0  8|   0   |13  P2.5
-                            P2.1  9|       |12  P2.4
-                            P2.2 10|       |11  P2.3
-                                   +-------+
- 
- *(TA0.2): Only flavors with a comparator have TA0.2 on PIN 6
- *(TXD/RXD): TimerSerial: P3 = TXD, P4 = RXD; Hardware Serial: P3 = RXD, P4 = TXD 
- * RED_LED = LED1 = P1_0 = pin 2 
- * GREEN_LED = LED2 = P1_6 = pin 14
- * PUSH2 = S2 = P1_3 = pin 5
+The following diagrams show the complete pin map for the LaunchPad MSP430G2452 and MSP430G2553 in Energia. 
+
+[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/1954274_orig.jpg]]<br/>
+[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/6955669_orig.jpg]]<br/>
 
 V1.5 and later of the launchpad shipped without pullup resistors (C24 R34 47Kohm) on PUSH2 (S2 or P1_3 or pin 5). This is to reduce power consumption (77uA) if port P1_3 is driven LOW.
 On your LaunchPad just below the "M" in the text "MSP-EXP430G2" see if R34 is missing. To make sketches that are using PUSH2 on newer launchpads work, the pinMode has to be changed to enable the internal pullup resistor in the MSP430. This is a simple change
