@@ -24,13 +24,13 @@ To turn on the red LED.
 
 The following diagrams show the complete pin map for the LaunchPad MSP430G2452 and MSP430G2553 in Energia. 
 
-[[images/1954274_orig.jpg]]
+[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/1777307_orig.jpg]]
 <br/>
 <font color="red"><b>• CAUTION </b><br>
 For the MSP430G2553, the jumpers J3 for serial port depend on the revision of the LaunchPad board, revision 1.5 (<i>top</i>)</font>
-[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/8897205_orig.png]]
+[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/579824_orig.jpg]]
 <font color="red">or revision 1.4 (<i>bottom</i>). <br>See <a href="https://github.com/energia/Energia/wiki/Serial-Communication#wiki-Hardware_UART_on_Launchpad_14">Hardware UART on Launchpad 1.4</a><br></font><br><p align="center">
-[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/8144962.png]]</p>
+[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/5088215.png]]</p>
 <br>
 
 V1.5 and later of the launchpad shipped without pullup resistors (C24 R34 47Kohm) on PUSH2 (S2 or P1_3 or pin 5). This is to reduce power consumption (77uA) if port P1_3 is driven LOW.
