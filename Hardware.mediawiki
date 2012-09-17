@@ -24,11 +24,11 @@ To turn on the red LED.
 
 The following diagrams show the complete pin map for the LaunchPad MSP430G2452 and MSP430G2553 in Energia. 
 
-[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/1777307_orig.jpg]]
+[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/6513952_orig.png]]
 <br/>
 <font color="red"><b>• CAUTION </b><br>
 For the MSP430G2553, the jumpers J3 for serial port depend on the revision of the LaunchPad board, revision 1.5 (<i>top</i>)</font>
-[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/579824_orig.jpg]]
+[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/9135673_orig.png]]
 <font color="red">or revision 1.4 (<i>bottom</i>). <br>See <a href="https://github.com/energia/Energia/wiki/Serial-Communication#wiki-Hardware_UART_on_Launchpad_14">Hardware UART on Launchpad 1.4</a><br></font><br><p align="center">
 [[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/5088215.png]]</p>
 <br>
@@ -42,3 +42,10 @@ or <code>pinMode(P1_3, INPUT);</code> becomes <code>pinMode(P1_3, INPUT_PULLUP);
 
 =====Serial port communication, Hardware UART =====
 * (Launchpad board v1.5) If you need to use the hardware UART on say an MSP430G2553, you need to rotate the RX/TX jumpers (Rickta59 on IRC)
+
+===Fraunchpad (MSP-EXP430FR5739)===
+Energia supports the FraunchPad with MSP430FR5739. Common revision is V1.1.
+
+The following diagram shows the complete pin map for the FraunchPad MSP430FR5739 in Energia. 
+
+[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/7467377_orig.png]]
