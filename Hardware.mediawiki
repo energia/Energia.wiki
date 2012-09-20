@@ -48,4 +48,4 @@ Energia supports the FraunchPad with MSP430FR5739. Common revision is V1.1.
 
 The following diagram shows the complete pin map for the FraunchPad MSP430FR5739 in Energia. 
 
-[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/7467377_orig.png]]
+[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/8941013_orig.jpg]]
