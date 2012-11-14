@@ -1,4 +1,4 @@
-===Launchpad (MSP-EXP430G2)===
+==Launchpad (MSP-EXP430G2)==
 Energia supports the LaunchPad with msp430g2231, msp430g2452 and msp430g2553. These are the most popular devices. V1.4 and earlier LaunchPad shipped with msp430g2231. The 430BOOST-SENSE1 ships with the msp430g2452 and LaunchPad v1.5 ships with msp430g2553.
 Pin numbering for the LaunchPad variant in Energia follows the pin numbering of the header on the LaunchPad (see pin mapping diagram below for details). Example: LED1 can be turned on with:
 
@@ -24,13 +24,19 @@ To turn on the red LED.
 
 The following diagrams show the complete pin map for the LaunchPad MSP430G2452 and MSP430G2553 in Energia. 
 
-[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/6513952_orig.png]]
+==LaunchPad MSP430G2452==
+[[images/LaunchPad MSP430G2452-v1.5.jpg]]
+[[images/LaunchPad MSP430G2452-v1.4.jpg]]
 <br/>
 <font color="red"><b>• CAUTION </b><br>
+
+==LaunchPad MSP430G2553==
 For the MSP430G2553, the jumpers J3 for serial port depend on the revision of the LaunchPad board, revision 1.5 (<i>top</i>)</font>
-[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/9135673_orig.png]]
+[[images/LaunchPad MSP430G2553-V1.5.jpg]]
+
 <font color="red">or revision 1.4 (<i>bottom</i>). <br>See <a href="https://github.com/energia/Energia/wiki/Serial-Communication#wiki-Hardware_UART_on_Launchpad_14">Hardware UART on Launchpad 1.4</a><br></font><br><p align="center">
-[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/5088215.png]]</p>
+[[images/LaunchPad MSP430G2553-v1.4.jpg]]
+</p>
 <br>
 
 V1.5 and later of the launchpad shipped without pullup resistors (C24 R34 47Kohm) on PUSH2 (S2 or P1_3 or pin 5). This is to reduce power consumption (77uA) if port P1_3 is driven LOW.
@@ -43,9 +49,9 @@ or <code>pinMode(P1_3, INPUT);</code> becomes <code>pinMode(P1_3, INPUT_PULLUP);
 =====Serial port communication, Hardware UART =====
 * (Launchpad board v1.5) If you need to use the hardware UART on say an MSP430G2553, you need to rotate the RX/TX jumpers (Rickta59 on IRC)
 
-===Fraunchpad (MSP-EXP430FR5739)===
+==Fraunchpad MSP-EXP430FR5739==
 Energia supports the FraunchPad with MSP430FR5739. Common revision is V1.1.
 
 The following diagram shows the complete pin map for the FraunchPad MSP430FR5739 in Energia. 
 
-[[http://embeddedcomputing.weebly.com/uploads/1/1/6/2/11624344/8941013_orig.jpg]]
+[[images/FraunchPad MSP430FR5739-v1.1.jpg]]
