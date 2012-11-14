@@ -24,13 +24,14 @@ To turn on the red LED.
 
 The following diagrams show the complete pin map for the LaunchPad MSP430G2452 and MSP430G2553 in Energia. 
 
-==LaunchPad MSP430G2452==
+===LaunchPad MSP430G2452===
+For the MSP430G2452, the jumpers J3 for serial port are unchanged although their order changes according to the revision of the LaunchPad board, revision 1.5 or 1.4.
 [[images/LaunchPad MSP430G2452-v1.5.jpg]]
 [[images/LaunchPad MSP430G2452-v1.4.jpg]]
 <br/>
-<font color="red"><b>• CAUTION </b><br>
 
-==LaunchPad MSP430G2553==
+===LaunchPad MSP430G2553===
+<font color="red"><b>• CAUTION </b><br>
 For the MSP430G2553, the jumpers J3 for serial port depend on the revision of the LaunchPad board, revision 1.5 (<i>top</i>)</font>
 [[images/LaunchPad MSP430G2553-V1.5.jpg]]
 
@@ -39,14 +40,14 @@ For the MSP430G2553, the jumpers J3 for serial port depend on the revision of th
 </p>
 <br>
 
-V1.5 and later of the launchpad shipped without pullup resistors (C24 R34 47Kohm) on PUSH2 (S2 or P1_3 or pin 5). This is to reduce power consumption (77uA) if port P1_3 is driven LOW.
-On your LaunchPad just below the "M" in the text "MSP-EXP430G2" see if R34 is missing. To make sketches that are using PUSH2 on newer launchpads work, the pinMode has to be changed to enable the internal pullup resistor in the MSP430. This is a simple change
+V1.5 and later of the launchpad shipped without pull-up resistors (C24 R34 47Kohm) on PUSH2 (S2 or P1_3 or pin 5). This is to reduce power consumption (77uA) if port P1_3 is driven LOW.
+On your LaunchPad just below the "M" in the text "MSP-EXP430G2" see if R34 is missing. To make sketches that are using PUSH2 on newer launchpads work, the pinMode has to be changed to enable the internal pull-up resistor in the MSP430. This is a simple change
 
 e.g. <code>pinMode(PUSH2, INPUT);</code> becomes <code>pinMode(PUSH2, INPUT_PULLUP);</code>
 or <code>pinMode(P1_3, INPUT);</code> becomes <code>pinMode(P1_3, INPUT_PULLUP);</code>
 
 
-=====Serial port communication, Hardware UART =====
+====Serial port communication, Hardware UART====
 * (Launchpad board v1.5) If you need to use the hardware UART on say an MSP430G2553, you need to rotate the RX/TX jumpers (Rickta59 on IRC)
 
 ==Fraunchpad MSP-EXP430FR5739==
