@@ -1,4 +1,7 @@
 __NOTOC__
+==Known issues in 0101E0008==
+=====Core functionality=====
+
 ==Known issues in 0101E0006==
 =====Core functionality=====
 
