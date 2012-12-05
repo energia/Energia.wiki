@@ -50,9 +50,19 @@ or <code>pinMode(P1_3, INPUT);</code> becomes <code>pinMode(P1_3, INPUT_PULLUP);
 ===Serial port communication, Hardware UART===
 * (Launchpad board v1.5) If you need to use the hardware UART on say an MSP430G2553, you need to rotate the RX/TX jumpers (Rickta59 on IRC)
 
-==Fraunchpad MSP-EXP430FR5739==
+==Fraunchpad (MSP-EXP430FR5739)==
 Energia supports the FraunchPad with MSP430FR5739. Common revision is V1.1.
 
 The following diagram shows the complete pin map for the FraunchPad MSP430FR5739 in Energia. 
 
 [[images/FraunchPad MSP430FR5739-v1.1.jpg]]
+
+
+==StellarPad (EK-LM4F120XL)==
+
+Energia supports the StellarPad with LM4F120H5QR. Common revision is V1.
+
+The following diagram shows the complete pin map for the StellarPad LM4F in Energia. 
+
+
+[[images/StellarPad — Pins Maps.jpg]]
