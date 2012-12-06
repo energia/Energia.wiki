@@ -66,3 +66,5 @@ The following diagram shows the complete pin map for the StellarPad LM4F in Ener
 
 
 [[images/StellarPad — Pins Maps.jpg]]
+
+[[images/StellarPad BACK — Pins Maps.jpg]]
