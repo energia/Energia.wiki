@@ -14,7 +14,7 @@ If TI's Code Composer Studio 5.x with MSP430 suport is already installed on your
 =====For Linux Users=====
 The LaunchPad drivers are already installed on most Linux distribution and no further steps are required. If the LaunchPad is not recognized then libusb might not be installed on your system.
 ==Download Energia==
-The most recent release of Energia can be downloaded from the [http://energia.github.com/Energia/download download] page.
+The most recent release of Energia can be downloaded from the [http://energia.nu/download download] page.
 
 =====Windows Users===== 
 Double click and extract the energia-0101EXXXX-windows.zip file to a desired location.
