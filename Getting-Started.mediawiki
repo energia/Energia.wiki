@@ -11,6 +11,20 @@ If TI's Code Composer Studio 5.x with MSP430 suport is already installed on your
 # Download the LaunchPad drivers for Mac OS X: [https://github.com/energia/Energia/raw/gh-pages/files/MSP430LPCDC-1.0.3b.zip LaunchPad CDC drivers zip file for Mac OS X]
 # Unzip and double click MSP430LPCDC 1.0.3b.pkg
 # Follow the instructions.
+
+If a window pop-ups and claims “Energia” is damaged and can’t be opened. You should move it to the Trash", fear not: the "damaged application" message is a cryptic reminder that Energia isn't signed and thus not truth-worthy according to Mountain Lion.
+ 
+Proceed as follow:
+# Launch Systems Preferences on the Apple menu
+# Select Security and Privacy
+# Click on the padlock, type your password and confirm
+# Select Authorise the apps downloaded from everywhere and confirm
+# Go back to the folder containing Energia 
+# Ctrl-click on Energia and select Open
+# If a message asks you to confirm, confirm
+# Once Energia is running, go back the the Systems Preferences and select the previous setting for Authorise the apps, either Mac App Store or Mac App Store and Identified developers.
+# Next time you double-click on Energia, the application will be launched normally.
+
 =====For Linux Users=====
 The LaunchPad drivers are already installed on most Linux distribution and no further steps are required. If the LaunchPad is not recognized then libusb might not be installed on your system.
 ==Download Energia==
