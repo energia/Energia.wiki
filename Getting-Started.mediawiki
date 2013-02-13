@@ -12,19 +12,6 @@ If TI's Code Composer Studio 5.x with MSP430 suport is already installed on your
 # Unzip and double click MSP430LPCDC 1.0.3b.pkg
 # Follow the instructions.
 
-If a window pop-ups and claims “Energia” is damaged and can’t be opened. You should move it to the Trash", fear not: the "damaged application" message is a cryptic reminder that Energia isn't signed and thus not truth-worthy according to Mountain Lion.
- 
-Proceed as follow:
-# Launch Systems Preferences on the Apple menu
-# Select Security and Privacy
-# Click on the padlock, type your password and confirm
-# Select Authorise the apps downloaded from everywhere and confirm
-# Go back to the folder containing Energia 
-# Ctrl-click on Energia and select Open
-# If a message asks you to confirm, confirm
-# Once Energia is running, go back the the Systems Preferences and select the previous setting for Authorise the apps, either Mac App Store or Mac App Store and Identified developers.
-# Next time you double-click on Energia, the application will be launched normally.
-
 =====For Linux Users=====
 The LaunchPad drivers are already installed on most Linux distribution and no further steps are required. If the LaunchPad is not recognized then libusb might not be installed on your system.
 ==Download Energia==
@@ -43,6 +30,23 @@ On OS X 10.8, as Energia 0101E0009 isn't signed, proceed as follow:
 * First time you use Energia, press `ctrl` and click on Energia, choose `Open` on the menu.
 * A window states Energia isn't signed and asks for confirmation to launch it: confirm and Energia starts.
 * This procedure isn't required after.
+
+If a window pop-ups and claims 
+	“Energia” is damaged and can’t be opened. You should move it to the Trash" 
+don't panic! 
+
+The "damaged application" message is a cryptic reminder that Energia isn't signed and thus not truth-worthy according to Mountain Lion.
+
+Proceed as follow:
+# Launch Systems Preferences on the Apple menu
+# Select Security and Privacy
+# Click on the padlock, type your password and confirm
+# Select Authorise the apps downloaded from everywhere and confirm
+# Go back to the folder containing Energia 
+# Ctrl-click on Energia and select Open
+# If a message asks you to confirm, confirm
+# Once Energia is running, go back the the Systems Preferences and select the previous setting for Authorise the apps, either Mac App Store or Mac App Store and Identified developers.
+# Next time you double-click on Energia, the application will be launched normally.
 
 ==Starting Energia==
 Double click Energia.exe (Windows users) / Energia.app (Mac OS X users). Energia will start and an empty Sketch window will appear.
