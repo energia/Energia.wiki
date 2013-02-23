@@ -4,7 +4,7 @@ Labels and milestones are very helpful for sorting, grouping and managing the is
 Labels allow to sort the issues and prioritise them:
 
 ===Typology===
-* '''Bug'''
+* '''Bug''': please provide isolated code to ease fixing it!
 * '''Question''': open question
 * '''Energia IDE''': Energia IDE-related features
 * '''Example'''
@@ -21,14 +21,14 @@ Labels allow to sort the issues and prioritise them:
 * '''Mac OS X'''
 * '''Windows'''
 
-===Other classification===
+===Other Classification===
 * '''Duplicate''': duplicate issue, please merge
 * '''Invalid'''
 * '''Defer'''
 
 <i> More than one label can be used, eg. <code>Bug</code> <code>Core</code>. </i>
 
-==Milestones===
+==Milestones==
 A milestone groups issues to be fixed before releasing a deliverable, with a deadline.
 
 As at today, 
