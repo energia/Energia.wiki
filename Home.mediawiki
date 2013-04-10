@@ -2,6 +2,8 @@
 <br/>
 [[Getting Started]]
 <br/>
+[[Recommended Books]]
+<br/>
 [[Help|Getting Help]]
 <br/>
 [[FLASH and estimated RAM Usage]]
