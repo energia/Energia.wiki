@@ -4,6 +4,8 @@
 <br/>
 [[Help|Getting Help]]
 <br/>
+[[FLASH and estimated RAM Usage]]
+<br/>
 [[Known Issues]]
 <br/>
 [[Hardware|Hardware pin mapping]]
