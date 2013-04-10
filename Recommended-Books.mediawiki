@@ -9,7 +9,7 @@ Embedded computing mixes hardware and software. If electronics provides the comm
 
 I strongly recommend starting with [http://makezine.com/getstartedarduino Getting Started with Arduino] by Massimo Banzi, co-founder of Arduino. 
 
-This book provides an introduction to Arduino and gives the basics. Although the book is intended at the Arduino boards, Energia is a fork of Arduino and shares the same software, but with different hardware. 
+This book provides an introduction to Arduino and gives the basics. Although the book is intended primarily for the Arduino boards, Energia is a fork of Arduino and shares the same software, but with different hardware. 
 
 [[http://oreilly.com/catalog/covers/9780596155513_cat.gif]]
 
