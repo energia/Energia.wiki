@@ -28,6 +28,7 @@ Please note this is only an estimate, but if the estimated SRAM is close to the 
 Remember
 * MSP430G2452 = 8 KB of FLASH and 256 bytes of RAM
 * MSP430G2553 = 16 KB of FLASH and 512 bytes of RAM
+* Stellaris LM4F120H5QR = 256 KB FLASH and 32 KB RAM
 
 ===Finding the Location of the elf file===
 
