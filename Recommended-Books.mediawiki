@@ -2,7 +2,7 @@ Everything has a start and everyone has been a beginner.
 
 There are great books to help you starting with Energia and designing elaborate projects with the LaunchPads.
 
-Embedded computing mixes hardware and software. If electronics provides the common ground, each sensor relies on a specific scientific field —as light, sound, thermodynamics, robotics, data acquisition and processing...
+Embedded computing mixes hardware and software. If electronics provides the common ground, each sensor relies on a specific scientific field —as light, sound, thermodynamics, robotics,... Also required, a background in data acquisition and processing, some programming skills, especially a knowledge of the C++ language!
 
 
 ===Beginners===
@@ -16,7 +16,7 @@ This book provides an introduction to Arduino and gives the basics. Although the
 This was the first book I read on embedded computing.
 
 
-===Advanced Users===
+===More Advanced Users===
 
 For a more advanced exploration, [http://shop.oreilly.com/product/0636920022244.do Arduino Cookbook] by Michael Margolis provides details on every aspect of software and hardware, describes elaborate projects, discuss different solutions, and provides useful tips and tricks. 
 
