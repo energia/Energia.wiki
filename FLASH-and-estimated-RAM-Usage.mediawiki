@@ -6,7 +6,7 @@ To know the FLASH and an estimate of the RAM used,
 
   /Applications/Energia.app/Contents/Resources/Java/hardware/tools/msp430/bin/msp430-size`
 
-* Compile a sketch and find the location of the elf file –*see attached screen shots on how to find the location on the console*
+* Compile a sketch and find the location of the elf file –'see attached screen-shots on how to find the location on the console'
 
   /var/folders/kd/70m4ltxn14l086ddy860ff3c0000gn/T/build7439050874009286986.tmp/Blink.cpp.elf`
 
