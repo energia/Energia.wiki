@@ -1,45 +1,26 @@
 ===Using Energia Software===
 * [[Getting Started]]
-<br/>
 * [[Recommended Books]]
-<br/>
 * [[FLASH and estimated RAM Usage]]
-<br/>
 * [[Differences between Energia and Arduino]]
-<br/>
 * [[Help|Getting Help]]
-<br/>
 
 ===Using LaunchPad Hardware===
 * [[Hardware|Hardware pin mapping]]
-<br/>
 * [[Serial-Communication]]
-<br/>
 * [[Linux Serial Communication]]
-<br/>
 
 ===Energia Project===
 * [[Release Notes]]
-<br/>
 * [[Known Issues]]
-<br/>
 * [[Bug fix and new feature review process]]
-<br/>
 * [[Labels and Milestones]]
-<br/>
 * [[Coding Style]]
-<br/>
 * [[Using hub| Using hub to attach a pull request to an existing issue]]
-<br/>
 * [[Common error messages]]
-<br/>
 
 ===Useful Links===
 * [http://forum.43oh.com/forum/28-energia/ Energia for MSP430 at 43oh forum]
-<br/>
 * [http://forum.43oh.com/forum/30-energia-libraries/ Energia libraries for MSP430 at 43oh forum]
-<br/>
 * [http://forum.stellarisiti.com/forum/63-energia Energia for StellarPad at Stellaristi forum]
-<br/>
 * [http://forum.stellarisiti.com/forum/64-energia-libraries Energia libraries for StellarPad at Stellaristi forum]
-<br/>
