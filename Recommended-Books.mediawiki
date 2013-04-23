@@ -25,7 +25,7 @@ For a more advanced exploration, [http://shop.oreilly.com/product/0636920022244.
 I use this book as a reference for my projects. 
 
 
-===
+===For the LaunchPad MSP430 with Energia===
 
 At last, a book for the LaunchPad MSP430 with Energia!
 
