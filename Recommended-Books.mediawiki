@@ -23,3 +23,16 @@ For a more advanced exploration, [http://shop.oreilly.com/product/0636920022244.
 [[http://akamaicovers.oreilly.com/images/9780596802486/cat.gif]]
 
 I use this book as a reference for my projects. 
+
+
+===
+
+At last, a book for the LaunchPad MSP430 with Energia!
+
+[http://store.elsevier.com/product.jsp?isbn=9780124115880&_requestid=706413 Getting Started with the MSP430 Launchpad] is specifically written for the LaunchPad MSP430 with Energia.
+
+[[http://secure-ecsd.elsevier.com/covers/80/Tango2/large/9780124115880.jpg]]
+
+I can't wait reading it!
+
+
