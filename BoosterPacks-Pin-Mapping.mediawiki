@@ -1,5 +1,6 @@
 Here are pins maps for BoosterPacks supported by Energia.
 
+==MSP430 / StellarPad / TivaPad Pins Correspondence==
 The pins names are those of the MSP430. Check the correspondence for the StellarPad / TivaPad below:
 [[images/BoosterPack Pins.jpg]]
 
