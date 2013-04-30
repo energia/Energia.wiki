@@ -17,7 +17,7 @@ The pins names are those of the MSP430. Check the correspondence for the Stellar
 [[images/Universal Colour LCD BoosterPack.jpg]]
 
 ==2.2" LCD with Touch Panel BoosterPack==
-[[images/2.2" LCD with Touch Panel BoosterPack.jpg]]
+[[images/2.2 LCD with Touch Panel BoosterPack.jpg]]
 
 ==Anaren CC110L AIR BoosterPack==
 [[images/Anaren CC110L AIR BoosterPack.jpg]]
