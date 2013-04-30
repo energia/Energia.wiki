@@ -1,0 +1,25 @@
+Here are pins maps for BoosterPacks supported by Energia.
+
+The pins names are those of the MSP430. Check the correspondence for the StellarPad / TivaPad below:
+[[images/BoosterPack Pins.jpg]]
+
+==BoosterPack Prototype==
+[[images/BoosterPack Prototype.jpg]]
+
+==Capacitive Touch BoosterPack==
+[[images/Capacitive Touch BoosterPack.jpg]]
+
+==The $4.30 LCD BoosterPack / Nokia 7110 LCD==
+[[images/The $4.30 LCD BoosterPack : Nokia 7110 LCD.jpg]]
+
+==Universal Colour LCD BoosterPack==
+[[images/Universal Colour LCD BoosterPack.jpg]]
+
+==2.2" LCD with Touch Panel BoosterPack==
+[[images/2.2" LCD with Touch Panel BoosterPack.jpg]]
+
+==Anaren CC110L AIR BoosterPack==
+[[images/Anaren CC110L AIR BoosterPack.jpg]]
+
+==Educational BoosterPack — Pins Map==
+[[images/Educational BoosterPack — Pins Map.jpg]]
