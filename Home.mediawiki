@@ -6,7 +6,8 @@
 * [[Help|Getting Help]]
 
 ===Using LaunchPad Hardware===
-* [[Hardware|Hardware pin mapping]]
+* [[Hardware|LaunchPads Pin Mapping]]
+* [[BoosterPacks Pin Mapping]]
 * [[Serial-Communication]]
 * [[Linux Serial Communication]]
 
