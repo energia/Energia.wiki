@@ -1,6 +1,7 @@
 ===Using Energia Software===
 * [[Getting Started]]
 * [[Recommended Books]]
+* [[Build Energia]] 
 * [[FLASH and estimated RAM Usage]]
 * [[Differences between Energia and Arduino]]
 * [[Help|Getting Help]]
