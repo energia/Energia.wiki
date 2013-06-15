@@ -5,9 +5,24 @@ There are great books to help you starting with Energia and designing elaborate 
 Embedded computing mixes hardware and software. If electronics provides the common ground, each sensor relies on a specific scientific field —as light, sound, thermodynamics, robotics,... Also required, a background in data acquisition and processing, some programming skills, especially a knowledge of the C++ language!
 
 
+===For the LaunchPad MSP430 with Energia===
+
+At last, a book for the LaunchPad MSP430 with Energia!
+
+[http://store.elsevier.com/product.jsp?isbn=9780124115880&_requestid=706413 Getting Started with the MSP430 Launchpad] is specifically written for the LaunchPad MSP430 with Energia. 
+
+[[http://secure-ecsd.elsevier.com/covers/80/Tango2/large/9780124115880.jpg]]
+
+The book offers a step-by-step introduction to embedded computing with hands-on projects. Each chapter starts with a project, introduces the concepts and then discusses them. I really like the progressive approach and the 26 projects, from a blinking LED to a more complex musical instrument or message displayed on a LCD. 
+
+Although the Educational BoosterPack is the recommended companion for this book, schematics are provided for the corresponding breakout sensors on a breadboard. The book is fully illustrated with clear diagrams and schematics —alas in B&W.
+
+A highly recommended book for starting with the MSP430 and Energia!
+
+
 ===Beginners===
 
-I strongly recommend starting with [http://makezine.com/getstartedarduino Getting Started with Arduino] by Massimo Banzi, co-founder of Arduino. 
+Second best option for an introduction to embedded computing is [http://makezine.com/getstartedarduino Getting Started with Arduino] by Massimo Banzi, co-founder of Arduino. 
 
 This book provides an introduction to Arduino and gives the basics. Although the book is intended primarily for the Arduino boards, Energia is a fork of Arduino and shares the same software, but with different hardware. 
 
@@ -23,16 +38,5 @@ For a more advanced exploration, [http://shop.oreilly.com/product/0636920022244.
 [[http://akamaicovers.oreilly.com/images/9780596802486/cat.gif]]
 
 I use this book as a reference for my projects. 
-
-
-===For the LaunchPad MSP430 with Energia===
-
-At last, a book for the LaunchPad MSP430 with Energia!
-
-[http://store.elsevier.com/product.jsp?isbn=9780124115880&_requestid=706413 Getting Started with the MSP430 Launchpad] is specifically written for the LaunchPad MSP430 with Energia.
-
-[[http://secure-ecsd.elsevier.com/covers/80/Tango2/large/9780124115880.jpg]]
-
-I can't wait reading it!
 
 
