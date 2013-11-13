@@ -5,6 +5,7 @@
 * [[FLASH and estimated RAM Usage]]
 * [[Differences between Energia and Arduino]]
 * [[Help|Getting Help]]
+* [[Energia: IDE and Framework]]
 
 ===Using LaunchPad Hardware===
 * [[Hardware|LaunchPads Pin Mapping]]
