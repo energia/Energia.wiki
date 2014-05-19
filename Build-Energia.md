@@ -3,7 +3,7 @@ The download section of the Energia website offers the official releases.
 However, many bugs are fixed on a daily basis and you may want to have the latest release of the code source of Energia.
 
 To do so,
-* just download the code source from the [GitGub repository](https://github.com/energia/Energia) ([zip file](https://github.com/energia/Energia/archive/master.zip)[zip file])
+* just download the code source from the [GitGub repository](https://github.com/energia/Energia) ([zip file](https://github.com/energia/Energia/archive/master.zip))
 * and compile it following those instructions available at [Building Arduino](http://code.google.com/p/arduino/wiki/BuildingArduino) for Windows, Mac OS X and Linux.
 
 They are written for Arduino but work for Energia. 
