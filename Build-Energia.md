@@ -4,7 +4,7 @@ However, many bugs are fixed on a daily basis and you may want to have the lates
 
 To do so,
 * just download the code source from the [https://github.com/energia/Energia GitHub repository] ([https://github.com/energia/Energia/archive/master.zip zip file])
-* and compile it following those instructions available at [http://code.google.com/p/arduino/wiki/BuildingArduino Building Arduino] for Windows, Mac OS X and Linux.
+* and compile it following those instructions available at [http://code.google.com/p/arduino/wiki/BuildingArduino](Building Arduino) for Windows, Mac OS X and Linux.
 
 They are written for Arduino but work for Energia. 
 
