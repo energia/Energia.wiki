@@ -1,5 +1,5 @@
 __NOTOC__
-Need help? The Energia [http://www.43oh.com/forum/viewforum.php?f=38 discussion forum] is hosted on 43oh.com.
+Need help? The Energia [http://forum.43oh.com/forum/119-energia/ discussion forum] is hosted on 43oh.com.
 ==Introduction==
 The goal of this process is to allow for authors to easily share / review / discuss newly implemented features and bug fixes before pushing them into master. The review process will have an author (thats you), the reviewers and the moderator who will give it a final blessing.
 ==Topic branches==
