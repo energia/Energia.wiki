@@ -25,7 +25,7 @@
 ===Useful Links===
 * [http://energia.nu/download/ Download]
 * [http://www.ti.com/ww/en/launchpad/home_head.html Texas Instruments LaunchPad Home Page]
-* [http://forum.43oh.com/forum/28-energia/ Energia for MSP430 at 43oh forum]
-* [http://forum.43oh.com/forum/30-energia-libraries/ Energia libraries for MSP430 at 43oh forum]
-* [http://forum.stellarisiti.com/forum/63-energia Energia for StellarPad at Stellaristi forum]
-* [http://forum.stellarisiti.com/forum/64-energia-libraries Energia libraries for StellarPad at Stellaristi forum]
+* [http://forum.43oh.com/forum/126-energia-msp/ Energia for MSP430 at 43oh forum]
+* [http://forum.43oh.com/forum/124-msp-energia-libraries/ Energia libraries for MSP430 at 43oh forum]
+* [http://forum.43oh.com/forum/125-energia-tivaccc3xxx/ Energia for StellarPad at Stellaristi forum]
+* http://forum.43oh.com/forum/127-tivac-cc3xxx-energia-libraries/ Energia libraries for StellarPad at Stellaristi forum]
